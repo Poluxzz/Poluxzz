@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=%E2%8A%B9+Bem-vindo+ao+meu+perfil!+%E2%8B%86;%E2%8A%B9+Software+Engineering+Student+%E2%8B%86;%E2%8A%B9+Code%2C+Learn%2C+Build.+%E2%8B%86" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F85149&center=true&vCenter=true&random=false&width=600&lines=%E2%8A%B9+Bem-vindo+ao+meu+perfil!+%E2%8B%86;%E2%8A%B9+Software+Engineering+Student+%E2%8B%86;%E2%8A%B9+Code%2C+Learn%2C+Build.+%E2%8B%86" alt="Typing SVG">
 </a>
 
 </div>
@@ -33,9 +33,9 @@ Atualmente, tenho domínio dos fundamentos da linguagem **C** e estou aprofundan
 
 <h3 align="left">🌐 Entre em contato</h3>
 
-[![E-mail](https://img.shields.io/badge/-Email-0D1117?style=for-the-badge\&logo=gmail\&logoColor=58A6FF)](mailto:denzeluis14@gmail.com)
-[![Discord](https://img.shields.io/badge/-Discord-0D1117?style=for-the-badge\&logo=discord\&logoColor=58A6FF)](https://discord.com/users/498956183043047434)
-[![Instagram](https://img.shields.io/badge/-Instagram-0D1117?style=for-the-badge\&logo=instagram\&logoColor=58A6FF)](https://www.instagram.com/poluxz_/)
+[![E-mail](https://img.shields.io/badge/-Email-0D1117?style=for-the-badge\&logo=gmail\&logoColor=F85149)](mailto:denzeluis14@gmail.com)
+[![Discord](https://img.shields.io/badge/-Discord-0D1117?style=for-the-badge\&logo=discord\&logoColor=F85149)](https://discord.com/users/498956183043047434)
+[![Instagram](https://img.shields.io/badge/-Instagram-0D1117?style=for-the-badge\&logo=instagram\&logoColor=F85149)](https://www.instagram.com/poluxz_/)
 
 <br clear="right"/>
 
